@@ -1,0 +1,10 @@
+# Save do jogo
+database.db
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+.env
